@@ -13,4 +13,4 @@ I'm a machine learning engineer working on computer vision. Most of my work is f
 
 I'm open to ML engineer roles in computer vision, multimodal, or edge ML, remote or in the Twin Cities.
 
-[Portfolio](https://battletaco.github.io) · [LinkedIn](https://www.linkedin.com/in/michael-ramirez-ml/)
+[Portfolio](https://battletaco.github.io) · [LinkedIn](https://www.linkedin.com/in/michael-ramirez-ml/) · [ORCID](https://orcid.org/0009-0009-6923-1062)
